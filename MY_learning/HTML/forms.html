@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- for from label is related to id in input -->
+
+    <form action="" target="_blank" method="post">
+        
+        <label for="name">
+            name
+            <input type="text" name="name" id="name">
+        </label>
+
+        <br>
+
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email">
+
+        <br>
+
+        <label for="password">
+            password
+            <input type="password" name="protected password" id="password">
+        </label>
+        
+        <br>
+
+        <!-- uploading resume -->
+
+        <label for="resume">Upload resume</label>
+        <input type="file" name="Upload resume" id="resume">
+
+        <br>
+
+        <!-- check box button ( can select multiple values ) -->
+
+        <label for="basketball">
+            basketball
+            <input type="checkbox" name="" id="basketball" value="basketball">
+        </label>
+
+        <label for="cricket">
+            cricket
+            <input type="checkbox" name="" id="cricket" value="cricket">
+        </label>
+
+        <br>
+
+        <!-- radio button ( can select single value ) ( grouped by the name attribute ) -->
+
+        <label for="student">
+            student
+            <input type="radio" name="current_status" id="student" value="student">
+        </label>
+
+        <label for="working professional">
+            working professional
+            <input type="radio" name="current_status" id="working professional" value="working professional">
+        </label>
+
+        <br>
+
+        <!-- select tag -->
+
+        <label for="Games"></label>
+        <select name="Games" id="Games">
+            <option value="" disabled selected>Choose from the drop down</option>
+            <option value="swimming">swimming</option>
+            <option value="shooting">shooting</option>
+            <option value="archery">archery</option>
+        </select>
+
+        <br>
+
+        <!-- date tag -->
+
+        <label for="dateofbirth">dateofbirth</label>
+        <input type="date" name="month" id="dateofbirth">
+
+        <button type="submit">login</button>
+
+    </form>
+
+
+</body>
+</html>
