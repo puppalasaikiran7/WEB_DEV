@@ -177,3 +177,27 @@ ________________
 -> required attribute will require mandatory filling
 
 
+__________________
+semantic tags	  |
+__________________|
+
+main
+header
+nav
+article
+section
+footer
+
+
+_________________
+videos and audio |
+_________________|
+
+video:
+_____
+<video src="video.mp4" controls controlslist="nodownload" ></video>
+
+audio:
+_____
+<audio src="audio.mp3" controls></audio>
+
