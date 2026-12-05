@@ -1,0 +1,179 @@
+HTML
+
+<!DOCTYPE html>
+
+_________
+meta tag |
+_________|
+
+<meta name="description" content ="this will be shown in the google search page description">
+
+___________
+heading   |
+__________|
+
+h1 to h6
+
+___________
+comments  |
+__________|
+
+<!-- you can type anything you want -->
+
+___________
+paragraph |
+__________|
+
+<p> loram400 </p>
+
+___________
+list	  |
+__________|
+
+ordered list ->   <ol> <li> </li> </ol>
+
+unordered list ->  <ul> <li> </li> </ul>
+
+description list -> <dl> <dt> </dt> <dd> </dd> </dl>
+
+___________
+anchors   |
+__________|
+
+<a href="https://www.google.com" target="_blank"> Google </a>
+<a href="mailto:skrnpuppala@gmail.com" > mail </a>
+<a href="tel:+12345>call me </a>
+
+
+href is an attribute 
+___________
+images	  |
+__________|
+
+<img src="something.png" alt="image  name" height=>
+
+
+src is an attribute 
+
+___________
+tables	  |
+__________|
+
+
+<table>
+	<thead>
+		<tr>
+			<th></th>
+			<th></th>
+		</tr>
+	</thead>
+
+	<tbody>
+		<tr>
+			<td></td>
+			<td></td>
+		</tr>
+	</tbody>
+</table>
+
+
+
+___________
+forms	  |
+__________|
+
+
+text:
+____
+
+<form action="file.php" target="_blank" method="post" >
+
+	<label for="fname"> first name </label>
+	<input type="text" id="fname" name="userfirstname" placeholder="enter your username">
+
+</form>
+
+
+
+radio: ( grouped by the name attribute )
+______
+
+<form method="post" target="_blank">
+
+	<label for="male">
+	<input type="radio" id="male" name="gender" value="male">
+
+	<label for="female">
+	<input type="radio" id="female" name="gender" value="female">
+
+</form>
+
+
+select element:
+_______________
+
+<select name="cars" id="cars">
+  <option value="volvo">Volvo</option>
+  <option value="saab">Saab</option>
+  <option value="mercedes">Mercedes</option>
+  <option value="audi">Audi</option>
+</select>
+
+
+attribute :
+_________
+
+selected = will select the particular value
+disabled = will disable the option to select that option
+title = this is the tool tip 
+
+
+form elements:
+_____________
+
+label
+input
+textarea
+fieldset
+select
+
+form attribute:
+______________
+
+method =post
+target = _blank
+action = file.php
+
+
+
+input types :
+___________
+
+1)text
+2)email
+3)password
+4)radio ( name , value is important which help in selecting the one single option )
+5)checkbox
+6)color
+7)date
+8)images
+9)file
+10)number  [ min=1 and max=10 and step=0.01 (ex:6.56) ]
+11)search
+12)tel
+13)button 
+14)submit
+15)reset
+16)range [min=0 and max=50]
+
+input attributes:
+________________
+
+-> id is used to linking the label element using for .
+-> name is used as the output variable.
+-> type is saying what is the type of the input that needs to be taken.
+-> placeholder is mostly used in the text type to display what you need to type in that .
+-> value attribute will specifies what data will be sent to server .
+-> required attribute will require mandatory filling
+
+
